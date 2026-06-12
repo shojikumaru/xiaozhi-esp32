@@ -150,6 +150,17 @@ void WifiBoard::SetNetworkEventCallback(NetworkEventCallback callback) {
 
 void WifiBoard::OnWifiConnectTimeout(void* arg) {
     auto* board = static_cast<WifiBoard*>(arg);
+
+    // With stored credentials, keep retrying instead of parking in config mode —
+    // a transient router/AP failure must not strand an already-provisioned device.
+    // Config mode remains reachable via the boot-button path (EnterWifiConfigMode).
+    if (!SsidManager::GetInstance().GetSsidList().empty()) {
+        ESP_LOGW(TAG, "WiFi connection timeout, retrying (credentials present)");
+        WifiManager::GetInstance().StopStation();
+        board->TryWifiConnect();
+        return;
+    }
+
     ESP_LOGW(TAG, "WiFi connection timeout, entering config mode");
 
     WifiManager::GetInstance().StopStation();

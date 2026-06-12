@@ -2,21 +2,21 @@
   {
     "type": "anim",
     "name": "eye_anim",
-    "align": "GFX_ALIGN_LEFT_MID",
-    "x": 10,
-    "y": 10,
+    "align": "GFX_ALIGN_CENTER",
+    "x": 0,
+    "y": 30,
     "anim": {
-      "mirror": "auto"
+      "mirror": "false"
     }
   },
   {
     "type": "anim",
     "name": "emerg_dlg",
-    "align": "GFX_ALIGN_LEFT_MID",
-    "x": 10,
-    "y": 10,
+    "align": "GFX_ALIGN_CENTER",
+    "x": 0,
+    "y": 30,
     "anim": {
-      "mirror": "auto"
+      "mirror": "false"
     }
   },
   {
@@ -88,9 +88,9 @@
   {
     "type": "anim",
     "name": "listen_anim",
-    "align": "GFX_ALIGN_TOP_MID",
+    "align": "GFX_ALIGN_CENTER",
     "x": 0,
-    "y": 25,
+    "y": 30,
     "anim": {
       "mirror": "false"
     }

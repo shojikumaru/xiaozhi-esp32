@@ -315,7 +315,10 @@ public:
         InitializeAxp2101();
         InitializeSpi();
         InitializeSH8601Display();
+#ifndef CONFIG_USE_EMOTE_MESSAGE_STYLE
+        // EmoteDisplay has no LVGL display; lvgl_port_add_touch would assert (disp != NULL)
         InitializeTouch();
+#endif
         InitializeButtons();
         InitializeTools();
     }
