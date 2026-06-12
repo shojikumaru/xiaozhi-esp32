@@ -1,0 +1,134 @@
+[
+  {
+    "emote": "happy",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "laughing",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "funny",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "loving",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "embarrassed",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "confident",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "delicious",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "sad",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "crying",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "sleepy",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "silly",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "angry",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "surprised",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "shocked",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "thinking",
+    "src": "confused.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "winking",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "relaxed",
+    "src": "Happy.eaf",
+    "loop": true,
+    "fps": 3
+  },
+  {
+    "emote": "confused",
+    "src": "confused.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "neutral",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "idle",
+    "src": "neutral.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "listening",
+    "src": "listen.eaf",
+    "loop": true,
+    "fps": 2
+  },
+  {
+    "emote": "speaking",
+    "src": "speaking.eaf",
+    "loop": true,
+    "fps": 3
+  }
+]
