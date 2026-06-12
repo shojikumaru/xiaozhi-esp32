@@ -1,5 +1,8 @@
 #include "wifi_board.h"
 #include "display/lcd_display.h"
+#ifdef CONFIG_USE_EMOTE_MESSAGE_STYLE
+#include "display/emote_display.h"
+#endif
 #include "esp_lcd_sh8601.h"
 
 #include "codecs/box_audio_codec.h"
@@ -142,7 +145,7 @@ private:
     i2c_master_bus_handle_t i2c_bus_;
     Pmic* pmic_ = nullptr;
     Button boot_button_;
-    CustomLcdDisplay* display_;
+    Display* display_;
     CustomBacklight* backlight_;
     PowerSaveTimer* power_save_timer_;
 
@@ -243,8 +246,12 @@ private:
         esp_lcd_panel_invert_color(panel, false);
         esp_lcd_panel_mirror(panel, DISPLAY_MIRROR_X, DISPLAY_MIRROR_Y);
         esp_lcd_panel_disp_on_off(panel, true);
+#ifdef CONFIG_USE_EMOTE_MESSAGE_STYLE
+        display_ = new emote::EmoteDisplay(panel, panel_io, DISPLAY_WIDTH, DISPLAY_HEIGHT);
+#else
         display_ = new CustomLcdDisplay(panel_io, panel,
                                         DISPLAY_WIDTH, DISPLAY_HEIGHT, DISPLAY_OFFSET_X, DISPLAY_OFFSET_Y, DISPLAY_MIRROR_X, DISPLAY_MIRROR_Y, DISPLAY_SWAP_XY);
+#endif
         backlight_ = new CustomBacklight(panel_io);
         backlight_->RestoreBrightness();
     }
